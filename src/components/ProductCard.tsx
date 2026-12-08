@@ -55,6 +55,7 @@ export function ProductCard({ product, onAdd }: ProductCardProps) {
 const styles = StyleSheet.create({
   card: {
     flex: 1,
+    maxWidth: '48.5%',
     backgroundColor: '#FFFFFF',
     borderRadius: 14,
     borderWidth: 1,
