@@ -14,3 +14,4 @@ Open in iOS Simulator (`i`), Android Emulator (`a`), or Expo Go.
 ## Milestones
 
 - **Assignment 1 (`assignment-1`)**: Static CampusStore Home screen with safe-area layout, Flexbox header, search input, and "Shop by Category" section.
+- **Assignment 2 (`assignment-2`)**: Controlled search input with conditional clear button & preview, typed `Category` data (`src/data/categories.ts`), reusable `CategoryCard` (`src/components/CategoryCard.tsx`), responsive 2-column `flexWrap` grid, and category tap alerts.
